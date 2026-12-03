@@ -1,0 +1,50 @@
+{
+  "id": "N04",
+  "title": "GEO answer evidence check",
+  "prompt": "Check which answers support their claims.",
+  "left_title": "Manual evidence review",
+  "right_title": "Local evidence CLI",
+  "left_steps": [
+    "Open saved answers and source versions",
+    "Compare each claim with its cited excerpt",
+    "Record exact links and opening evidence"
+  ],
+  "right_steps": [
+    "Select answers, excerpts and gold labels",
+    "Run check.py with the page and repo targets"
+  ],
+  "left_note": "Separate citation, link, rank and opening.",
+  "right_note": "Same synthetic observations; no web search.",
+  "right_kind": "verified_local",
+  "result_title": "Example evidence decisions",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Case 1 · 30 minutes",
+      "EXACT_SUPPORTED"
+    ],
+    [
+      "Case 4 · newer source",
+      "EXACT_SPAN_MISMATCH"
+    ],
+    [
+      "Case 5 · no source",
+      "SOURCE_UNKNOWN"
+    ]
+  ],
+  "evidence": "README.md#quick-start; check.py; examples/answers.jsonl",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "answers.jsonl",
+    "sources.jsonl"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Evidence review",
+  "left_button": "Compare evidence",
+  "right_actor": "Evidence check CLI",
+  "right_state": "Answers, sources and gold loaded",
+  "right_button": "Check citations",
+  "right_progress": "Matching claims to excerpts",
+  "right_done": "Evidence labels reported"
+}

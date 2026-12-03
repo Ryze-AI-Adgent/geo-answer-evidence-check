@@ -1,0 +1,5 @@
+{"id":"case-1","label":"EXACT_SUPPORTED"}
+{"id":"case-2","label":"OTHER_PATH"}
+{"id":"case-3","label":"DOMAIN_ONLY"}
+{"id":"case-4","label":"EXACT_SPAN_MISMATCH"}
+{"id":"case-5","label":"SOURCE_UNKNOWN"}

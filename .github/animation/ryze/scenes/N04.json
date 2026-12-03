@@ -1,0 +1,58 @@
+{
+  "id": "N04",
+  "title": "GEO answer evidence check",
+  "prompt": "Check which answers support their claims.",
+  "left_title": "Manual evidence review",
+  "right_title": "Ryze AI + local workflow",
+  "left_steps": [
+    "Retrieve answers.jsonl",
+    "Retrieve sources.jsonl",
+    "Retrieve gold.jsonl"
+  ],
+  "right_steps": [
+    "Select answers, excerpts and gold labels",
+    "Run check.py with the page and repo targets"
+  ],
+  "left_note": "Separate citation, link, rank and opening.",
+  "right_note": "Same synthetic observations; no web search.",
+  "right_kind": "related",
+  "result_title": "Example evidence decisions",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Case 1 · 30 minutes",
+      "EXACT_SUPPORTED"
+    ],
+    [
+      "Case 4 · newer source",
+      "EXACT_SPAN_MISMATCH"
+    ],
+    [
+      "Case 5 · no source",
+      "SOURCE_UNKNOWN"
+    ]
+  ],
+  "evidence": "README.md#quick-start; check.py; examples/answers.jsonl",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "answers.jsonl",
+    "sources.jsonl",
+    "gold.jsonl"
+  ],
+  "left_origin": "Files shown: 2 of 3",
+  "left_target": "Evidence review",
+  "left_button": "Compare evidence",
+  "right_actor": "Ryze AI",
+  "right_state": "Connected in sample",
+  "right_button": "Check citations",
+  "right_progress": "Review search context alongside the citation check",
+  "right_done": "Review search context alongside the citation check",
+  "left_transfer_mode": "local",
+  "right_platform": "Search Console",
+  "right_workflow": "related",
+  "right_prompt": "Review search queries and landing pages",
+  "right_connect_button": "Connect source",
+  "right_result_title": "Local result: Example evidence decisions",
+  "right_result_context": "Local tool output"
+}

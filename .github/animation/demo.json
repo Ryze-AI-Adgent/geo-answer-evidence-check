@@ -1,0 +1,31 @@
+{
+  "title": "Check saved answer evidence",
+  "mode": "Local JSONL / fictional source snapshots and answers",
+  "command": "python -B check.py examples/answers.jsonl examples/sources.jsonl --target-page https://example.com/guide --target-repo example-owner/evidence-demo --gold examples/gold.jsonl",
+  "result": [
+    [
+      "green",
+      "case-1: EXACT_SUPPORTED"
+    ],
+    [
+      "amber",
+      "case-2: OTHER_PATH"
+    ],
+    [
+      "amber",
+      "case-3: DOMAIN_ONLY"
+    ],
+    [
+      "amber",
+      "case-4: EXACT_SPAN_MISMATCH"
+    ],
+    [
+      "amber",
+      "case-5: SOURCE_UNKNOWN"
+    ]
+  ],
+  "exit_code": 1,
+  "footer": "Selected fields from the actual output of the synthetic fixture.",
+  "alt": "Five evidence labels separate exact support, a different URL, bare domain, conflict and unknown source.",
+  "capture_source_commit": "def137139eabda8b0636cc1072d65c0cc81d15fb"
+}
